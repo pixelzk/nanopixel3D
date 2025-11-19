@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NanoPixel 3D</title>
+    <!-- Blue pixel favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f0f0f'/%3E%3Crect x='8' y='8' width='16' height='16' fill='%233b82f6'/%3E%3C/svg%3E" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #050505;
+        color: #ffffff;
+        overflow: hidden; /* Prevent scroll on 3D canvas */
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0f0f0f;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #333;
+        border-radius: 3px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #555;
+      }
+    </style>
+    <!-- Import map for local dev without bundler if needed, but Vite handles this in build -->
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.3.1",
+    "react-dom/": "https://esm.sh/react-dom@18.3.1/",
+    "react/": "https://esm.sh/react@18.3.1/",
+    "lucide-react": "https://esm.sh/lucide-react@0.344.0?deps=react@18.3.1",
+    "@react-three/fiber": "https://esm.sh/@react-three/fiber@8.16.8?deps=three@0.160.0,react@18.3.1,react-dom@18.3.1",
+    "three": "https://esm.sh/three@0.160.0",
+    "@react-three/drei": "https://esm.sh/@react-three/drei@9.105.0?deps=three@0.160.0,react@18.3.1,react-dom@18.3.1,@react-three/fiber@8.16.8",
+    "postprocessing": "https://esm.sh/postprocessing@6.35.0?deps=three@0.160.0",
+    "@react-three/postprocessing": "https://esm.sh/@react-three/postprocessing@2.16.2?external=react,react-dom,three,@react-three/fiber&deps=three@0.160.0,react@18.3.1,react-dom@18.3.1,@react-three/fiber@8.16.8",
+    "vite": "https://aistudiocdn.com/vite@^7.2.2",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.1"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <!-- 必须使用相对路径 ./index.tsx，否则在 GitHub Pages 子目录部署时会找不到文件 -->
+    <script type="module" src="./index.tsx"></script>
+  </body>
+</html>

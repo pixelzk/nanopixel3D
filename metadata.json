@@ -1,0 +1,5 @@
+{
+  "name": "NanoPixel 3D new",
+  "description": "将普通图片转换为高科技感的3D粒子云，支持深度映射与交互式旋转预览。",
+  "requestFramePermissions": []
+}
